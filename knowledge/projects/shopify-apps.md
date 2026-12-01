@@ -3,7 +3,7 @@ id: project-shopify-apps
 title: Nasolv Shopify apps - two published App Store products
 type: project
 source_url: https://apps.shopify.com/partners/nagy-solution
-updated: 2026-09-25
+updated: 2026-10-08
 ---
 
 Nandor builds and sells his own Shopify apps under the brand **Nasolv** (from
@@ -42,11 +42,11 @@ history is too short to forecast, it says that plainly rather than printing a
 number it cannot support. It does not build purchase orders, because Shopify
 ships those for free.
 
-## In development: marketplace connectors
+## In development
 
-Two more apps are being built, both connecting a Shopify store to a European
-marketplace so a merchant can sell there without an ERP. Neither is on the App
-Store yet.
+Four more apps are being built. None is on the App Store yet. Two connect a
+Shopify store to a European marketplace so a merchant can sell there without an
+ERP:
 
 - **Kaufland connector.** Lists Shopify products on Kaufland by barcode (EAN),
   keeps stock in sync in both directions, imports Kaufland orders into Shopify and
@@ -58,11 +58,33 @@ Store yet.
   Shopify app syncs eMAG orders; the one earlier connector was withdrawn from the
   App Store.
 
+Two more are monitoring and sync tools built around browser automation:
+
+- **Supplier Sync.** Many suppliers only offer a website or a trade portal, with
+  no CSV or API. The app signs in the way the merchant does, with Playwright,
+  reads the stock the portal shows and writes it to the merchant's Shopify store
+  on a separate location, so the stock the merchant counts is never overwritten.
+  A run that reads something odd stops before writing instead of turning a broken
+  page into "sold out". A live view over WebSockets shows the bot signing in.
+  A demo exists and pilot merchants are being approached.
+- **Checkout Monitor.** Runs a store's buying flow in a real browser on a
+  schedule and shows what changed before a failure: theme and product changes
+  and the failed run on one replayable timeline. It never completes a payment.
+  The design uses Kafka as the event log, Playwright for the runs and a GraphQL
+  API with subscriptions for the timeline. Status on 9 October 2026: the app
+  and a single node Kafka broker are deployed, theme and product changes from a
+  test store already flow into Kafka, and the browser checks are the next step.
+  Nandor read the existing competition first (at least eight monitoring apps, none
+  with more than 31 reviews) and wrote down that the idea still has to prove its
+  one differentiator, which is showing the cause next to the failure.
+
 ## Stack and operations
 
 Remix and TypeScript, Shopify Polaris for the admin UI, Prisma and PostgreSQL,
 Playwright and axe-core for the scanning engine, Docker Compose behind Traefik
-on a VPS in Frankfurt, with Shopify handling billing and webhooks. Nandor runs
+on a VPS in Germany, with Shopify handling billing and webhooks. The newest app
+adds Apache Kafka (a single node broker he runs himself), which is hands-on:
+it receives real webhook events at low volume and has no production consumer yet. Nandor runs
 the deployments, the backups, the cron jobs and the support himself.
 
 ## What it proves
