@@ -2,7 +2,7 @@
 id: faq-availability
 title: FAQ - Availability, time zones, and location
 type: faq
-updated: 2026-10-02
+updated: 2026-12-01
 ---
 
 ## Where is Nandor located and what hours does he work?
@@ -19,8 +19,9 @@ accommodation.
 ## Can he work European hours?
 
 Yes. He has worked with German companies for years (Creator Linkup until
-September 2026, and several freelance clients in the DACH region) and
-communicates with them during European business hours as needed.
+September 2026, Greenblut in Freiburg since October 2026, and several freelance
+clients in the DACH region) and communicates with them during European business
+hours as needed, including fixed weekly meetings.
 
 ## What is he looking for?
 
@@ -46,7 +47,15 @@ available on whichever business hours the team needs.
 
 ## What is his notice period?
 
-He is available now and can start immediately: his role at Creator Linkup
-ended in September 2026. For
+He is available now and can start at short notice. Since October 2026 he works
+for Qompyl and two Shopify agencies, but all of these engagements are part time,
+so he has capacity for a full-time role or another substantial engagement. For
 full-time roles, timing is discussed individually; reach out at
 nandor@nagysolution.com.
+
+## Is he available even though he has clients?
+
+Yes. His current work (Qompyl, Greenblut and a Hungarian web agency, with a Swiss
+Shopify agency about to start) is all part time with fixed weekly meetings, and
+together it does not fill a working month. He is open to a full-time role, a
+contract, or another client.

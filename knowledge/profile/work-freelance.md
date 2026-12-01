@@ -1,13 +1,65 @@
 ---
 id: work-freelance
-title: Freelance Full Stack and Automation Engineer (June 2024 - present)
+title: Freelance Full Stack, Shopify and Automation Engineer (June 2024 - present)
 type: profile
-updated: 2026-10-02
+updated: 2026-12-01
 ---
 
-Nandor has run a continuous freelance practice since June 2024, serving 7+ clients
-across Germany, Switzerland and Canada (remote), alongside his full-time roles.
-Selected engagements:
+Nandor has run a continuous freelance practice since June 2024, serving 9+ clients
+across Germany, Switzerland, Hungary and Canada (remote), alongside his other roles.
+Since October 2026 most of it is Shopify work for agencies. Selected engagements:
+
+## Greenblut GmbH (Freiburg, Germany, since October 2026)
+
+Greenblut is a Shopify agency with an AI focus that serves merchants in the DACH
+region. Nandor works for them part time as a freelancer on conversion
+optimization and Shopify engineering for a German online shop (the end client is
+not named), joins the weekly team meeting, and writes his deliverables in German.
+After two weeks the agency let him publish low-risk changes to the live shop
+himself. In his first month he:
+
+- built an exit-intent popup with a welcome code, connected to Shopify Forms and
+  a welcome email;
+- rewrote 121 product titles, with a backup, a dry run that flagged suspected
+  duplicates, and a full before and after check;
+- rebuilt the navigation with dropdowns and a new mobile menu, and built a new
+  home page with a bestseller carousel;
+- added 27 redirects for broken and dead-end URLs found in Google Search Console;
+- wrote analyses: a measurement plan, a market price comparison, a contribution
+  margin estimate for the top products, Amazon review mining, and a test of how
+  ChatGPT recommends the shop.
+
+He also found that the abandoned cart emails reached almost nobody, and he kept
+the first month report honest: much of the November growth was seasonal, so he
+did not claim it as his result. Stack: Shopify Liquid, Shopify Forms and CLI,
+ShopifyQL, GitHub preview and staging, Search Console, Microsoft Clarity,
+DataForSEO, Merchant Center, Claude Code with skills and MCP servers.
+
+## A Hungarian web agency (since October 2026)
+
+Part-time Shopify subcontracting for a small Hungarian web agency. The agency and
+its clients are not named. Work in the first month:
+
+- A B2B webshop for catering, packaging and hygiene supplies with more than 7,000
+  products: descriptions, meta titles, meta descriptions and image alt text for
+  589 products, written only from real product data, in reviewed batches with a
+  backup before writing and a live check of every product afterwards. He also
+  mapped 424 uncategorized products to the Shopify Standard Product Taxonomy
+  (80 categories), after testing on 3 products first and dropping the CSV import
+  when its preview showed prices as 0. Quote-only products now hide their price
+  and buy button, and long collection texts get an accessible "read more".
+- A brand webshop: a custom product personalization feature in Liquid
+  (engraving or color print, image upload, live preview, and the choices carried
+  through to cart and order), built because the third-party customizer did not
+  render in the theme. It is scheduled to go live after client approval.
+
+All work happened on draft themes; the live theme was never touched directly.
+Stack: Shopify Liquid, bulk editor, Node.js, Puppeteer, Lighthouse, Python.
+
+## A Swiss Shopify agency (starting)
+
+An agreement for Shopify work with a Swiss Shopify agency is in place; the work
+starts once the kickoff is scheduled.
 
 ## A Canadian startup (ongoing, unnamed)
 
