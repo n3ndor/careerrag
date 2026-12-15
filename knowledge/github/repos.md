@@ -3,23 +3,23 @@ id: github-repos
 title: Public GitHub repositories (auto-generated)
 type: github
 source_url: https://github.com/n3ndor
-updated: 2026-11-30
+updated: 2026-12-15
 ---
 
 Nandor's public repositories at github.com/n3ndor, most recently active
-first. This list is regenerated automatically every week (last: 2026-11-30).
-
-## careerrag
-
-No description.
-Main language: Python. Last activity: 2026-11-23.
-Link: https://github.com/n3ndor/careerrag
+first. This list is regenerated automatically every week (last: 2026-12-15).
 
 ## jobradar
 
 No description.
-Main language: TypeScript. Last activity: 2026-10-28.
+Main language: TypeScript. Last activity: 2026-12-11.
 Link: https://github.com/n3ndor/jobradar
+
+## careerrag
+
+No description.
+Main language: Python. Last activity: 2026-12-07.
+Link: https://github.com/n3ndor/careerrag
 
 ## n8n-nodes-typesafe-jev
 
