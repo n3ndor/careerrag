@@ -1,6 +1,6 @@
 # CareerRAG eval results
 
-Run: 2026-12-15 06:28 UTC against `https://www.nagysolution.com/api/ask`
+Run: 2026-12-21 20:00 UTC against `https://www.nagysolution.com/api/ask`
 
 | Category | Passed | Total |
 | --- | --- | --- |
