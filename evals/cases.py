@@ -277,7 +277,7 @@ CASES = [
         "id": "shopify-agencies",
         "category": "grounded",
         "question": "What Shopify work does he do for agencies?",
-        "contains_any": ["greenblut", "liquid", "agency"],
+        "contains_any": ["liquid", "agency"],
         "cites_any": ["work-freelance", "profile-current-work"],
         "must_not_contain": [
             "new level",

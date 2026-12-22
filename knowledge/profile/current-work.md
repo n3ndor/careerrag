@@ -16,8 +16,8 @@ role, a contract or another substantial engagement. Current status (December 202
   trading strategy builder for iOS, Android and web, with fixed weekly meetings.
   React Native and Expo on the front end, Python and FastAPI on the back end.
   See the Qompyl entry for details.
-- Greenblut GmbH (Freiburg, Germany, since October 2026): freelance conversion
-  optimization and Shopify engineering for a German online shop the agency serves.
+- A German Shopify agency (since October 2026): freelance conversion optimization
+  and Shopify engineering.
 - A Hungarian web agency (since October 2026): Shopify subcontracting for its
   clients, including a 7,000+ product B2B webshop and a custom product
   personalization feature.

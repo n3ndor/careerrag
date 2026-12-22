@@ -19,7 +19,7 @@ accommodation.
 ## Can he work European hours?
 
 Yes. He has worked with German companies for years (Creator Linkup until
-September 2026, Greenblut in Freiburg since October 2026, and several freelance
+September 2026, a German Shopify agency since October 2026, and several freelance
 clients in the DACH region) and communicates with them during European business
 hours as needed, including fixed weekly meetings.
 
@@ -55,7 +55,7 @@ nandor@nagysolution.com.
 
 ## Is he available even though he has clients?
 
-Yes. His current work (Qompyl, Greenblut and a Hungarian web agency, with a Swiss
+Yes. His current work (Qompyl, a German and a Hungarian agency, with a Swiss
 Shopify agency about to start) is all part time with fixed weekly meetings, and
 together it does not fill a working month. He is open to a full-time role, a
 contract, or another client.

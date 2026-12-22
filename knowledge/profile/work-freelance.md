@@ -9,30 +9,13 @@ Nandor has run a continuous freelance practice since June 2024, serving 9+ clien
 across Germany, Switzerland, Hungary and Canada (remote), alongside his other roles.
 Since October 2026 most of it is Shopify work for agencies. Selected engagements:
 
-## Greenblut GmbH (Freiburg, Germany, since October 2026)
+## A German Shopify agency (since October 2026)
 
-Greenblut is a Shopify agency with an AI focus that serves merchants in the DACH
-region. Nandor works for them part time as a freelancer on conversion
-optimization and Shopify engineering for a German online shop (the end client is
-not named), joins the weekly team meeting, and writes his deliverables in German.
-After two weeks the agency let him publish low-risk changes to the live shop
-himself. In his first month he:
-
-- built an exit-intent popup with a welcome code, connected to Shopify Forms and
-  a welcome email;
-- rewrote 121 product titles, with a backup, a dry run that flagged suspected
-  duplicates, and a full before and after check;
-- rebuilt the navigation with dropdowns and a new mobile menu, and built a new
-  home page with a bestseller carousel;
-- added 27 redirects for broken and dead-end URLs found in Google Search Console;
-- wrote analyses: a measurement plan, a market price comparison, a contribution
-  margin estimate for the top products, Amazon review mining, and a test of how
-  ChatGPT recommends the shop.
-
-He also found that the abandoned cart emails reached almost nobody, and he kept
-the first month report honest: much of the November growth was seasonal, so he
-did not claim it as his result. Stack: Shopify Liquid, Shopify Forms and CLI,
-ShopifyQL, GitHub preview and staging, Search Console, Microsoft Clarity,
+Part-time freelance work on Shopify engineering and conversion optimization for
+a Shopify agency in Germany. He joins the weekly team meeting and writes his
+deliverables in German. The agency and its clients are not named, and project
+details and results are confidential. Stack: Shopify Liquid, Shopify Forms and
+CLI, ShopifyQL, GitHub preview and staging, Search Console, Microsoft Clarity,
 DataForSEO, Merchant Center, Claude Code with skills and MCP servers.
 
 ## A Hungarian web agency (since October 2026)
